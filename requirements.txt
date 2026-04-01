@@ -1,0 +1,14 @@
+# Telegram Bot Framework
+aiogram==3.10.0
+
+# Speech-to-Text (Whisper)
+openai-whisper
+
+# HTTP Clients
+httpx
+openai
+
+# Utilities
+ffmpeg-python
+python-dotenv
+certifi
